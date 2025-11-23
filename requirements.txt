@@ -1,0 +1,8 @@
+# Core Dependencies
+PySide6>=6.2.0
+
+# Optional Dependencies (recommended for full feature support)
+# Uncomment if you plan to use advanced export, charts, or markdown features
+# pandas>=1.3.0
+# matplotlib>=3.4.3
+# markdown>=3.3.4
