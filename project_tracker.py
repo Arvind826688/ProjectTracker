@@ -17,7 +17,7 @@ try:
         QLabel, QPushButton, QLineEdit, QProgressBar, QScrollArea, 
         QFrame, QDialog, QTextEdit, QMessageBox, QMenu, QSystemTrayIcon,
         QComboBox, QCheckBox, QSpinBox, QFileDialog, QDateEdit, QGridLayout,
-        QSplitter, QTabWidget, QGroupBox
+        QSplitter, QTabWidget, QGroupBox, QStyle
     )
     from PySide6.QtCore import (
         Qt, QTimer, QPropertyAnimation, QEasingCurve, QPoint, QSize,
@@ -702,7 +702,8 @@ class ProjectTrackerApp(QMainWindow):
     def _init_system_tray(self):
         """Initialize system tray icon"""
         self.tray_icon = QSystemTrayIcon(self)
-        self.tray_icon.setIcon(self.style().standardIcon(self.style().SP_ComputerIcon))
+        # FIXED: Use correct PySide6 StandardPixmap access
+        self.tray_icon.setIcon(self.style().standardIcon(QStyle.StandardPixmap.SP_DesktopIcon))
 
         # Tray menu
         tray_menu = QMenu()
