@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disciplin - Progress Tracker</title>
+  <link rel="stylesheet" href="../renderer/css/main.css">
+  <link rel="stylesheet" href="../renderer/css/themes.css">
+  <link rel="stylesheet" href="../renderer/css/glassmorphism.css">
+  <link rel="stylesheet" href="../renderer/css/animations.css">
+</head>
+<body data-theme="dark">
+  
+  <div id="app" class="app-container">
+    
+    <header class="app-header glass-panel">
+      <div class="header-left">
+        <h1 class="app-title">Disciplin</h1>
+        <div class="active-counter">
+          <span class="counter-label">Active:</span>
+          <span id="activeCount" class="counter-value">0</span>
+          <span class="counter-max">/ 5</span>
+        </div>
+      </div>
+      
+      <div class="header-center">
+        <div class="search-container">
+          <input 
+            type="text" 
+            id="searchInput" 
+            class="search-input" 
+            placeholder="Search projects..."
+          >
+        </div>
+      </div>
+      
+      <div class="header-right">
+        <button id="sortBtn" class="icon-btn" title="Sort projects">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M3 4h14M3 8h10M3 12h6M3 16h4"/>
+          </svg>
+        </button>
+        <button id="overlayBtn" class="icon-btn" title="Toggle overlay (Ctrl+Shift+O)">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <rect x="2" y="2" width="16" height="16" rx="2" stroke="currentColor" fill="none"/>
+            <rect x="5" y="5" width="10" height="10" rx="1" fill="currentColor"/>
+          </svg>
+        </button>
+        <button id="themeToggle" class="icon-btn" title="Toggle theme">
+          <svg id="themeIcon" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <circle cx="10" cy="10" r="5"/>
+          </svg>
+        </button>
+        <button id="settingsBtn" class="icon-btn" title="Settings">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M10 6a4 4 0 100 8 4 4 0 000-8zm0 6a2 2 0 110-4 2 2 0 010 4z"/>
+            <path d="M8.5 2L9 4h2l.5-2h-3zM8.5 18L9 16h2l.5 2h-3z"/>
+          </svg>
+        </button>
+        <button id="addProjectBtn" class="primary-btn">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+            <path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <span>New Project</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      
+      <section class="project-section" id="upcomingSection">
+        <div class="section-header">
+          <h2 class="section-title">Upcoming</h2>
+          <span class="section-count" id="upcomingCount">0</span>
+        </div>
+        <div class="project-grid" id="upcomingGrid" data-status="upcoming"></div>
+      </section>
+
+      <section class="project-section" id="activeSection">
+        <div class="section-header">
+          <h2 class="section-title">Active</h2>
+          <span class="section-count" id="activeCountDisplay">0</span>
+          <span class="section-limit">/ 5</span>
+        </div>
+        <div class="project-grid" id="activeGrid" data-status="active"></div>
+      </section>
+
+      <section class="project-section" id="completedSection">
+        <div class="section-header">
+          <h2 class="section-title">Completed</h2>
+          <span class="section-count" id="completedCount">0</span>
+        </div>
+        <div class="project-grid" id="completedGrid" data-status="completed"></div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <div id="projectModal" class="modal">
+    <div class="modal-content glass-panel">
+      <div class="modal-header">
+        <h3 id="modalTitle">New Project</h3>
+        <button class="modal-close" id="modalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="projectName">Project Name *</label>
+          <input type="text" id="projectName" class="form-input" placeholder="Enter project name" required>
+        </div>
+        <div class="form-group">
+          <label for="projectDescription">Description</label>
+          <textarea id="projectDescription" class="form-input" rows="3" placeholder="Optional description"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="projectDeadline">Deadline</label>
+            <input type="date" id="projectDeadline" class="form-input">
+          </div>
+          <div class="form-group">
+            <label for="projectCategory">Category</label>
+            <input type="text" id="projectCategory" class="form-input" placeholder="e.g., Work, Personal">
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="modalCancel" class="secondary-btn">Cancel</button>
+        <button id="modalSave" class="primary-btn">Save Project</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="settingsModal" class="modal">
+    <div class="modal-content glass-panel">
+      <div class="modal-header">
+        <h3>Settings</h3>
+        <button class="modal-close" id="settingsModalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="progressStepSelect">Progress Step Size</label>
+          <select id="progressStepSelect" class="form-input">
+            <option value="1">1%</option>
+            <option value="5" selected>5%</option>
+            <option value="10">10%</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="overlayOpacity">Overlay Opacity</label>
+          <input type="range" id="overlayOpacity" min="0.5" max="1" step="0.1" value="0.9" class="form-range">
+          <span id="opacityValue">90%</span>
+        </div>
+        <div class="form-group">
+          <label for="overlayPosition">Overlay Position</label>
+          <select id="overlayPosition" class="form-input">
+            <option value="top-left">Top Left</option>
+            <option value="top-right" selected>Top Right</option>
+            <option value="bottom-left">Bottom Left</option>
+            <option value="bottom-right">Bottom Right</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="enableSounds">
+            <span>Enable Sound Effects</span>
+          </label>
+        </div>
+        <div class="form-group">
+          <label for="sortOrder">Default Sort Order</label>
+          <select id="sortOrder" class="form-input">
+            <option value="manual" selected>Manual</option>
+            <option value="name">Name</option>
+            <option value="progress">Progress</option>
+            <option value="deadline">Deadline</option>
+            <option value="created">Date Created</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <button id="backupBtn" class="secondary-btn full-width">Backup Data</button>
+        </div>
+        <div class="form-group">
+          <button id="exportBtn" class="secondary-btn full-width">Export to CSV</button>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="settingsSave" class="primary-btn">Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="deleteModal" class="modal">
+    <div class="modal-content glass-panel modal-small">
+      <div class="modal-header">
+        <h3>Delete Project?</h3>
+        <button class="modal-close" id="deleteModalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to delete "<span id="deleteProjectName"></span>"?</p>
+        <p class="warning-text">This action cannot be undone.</p>
+      </div>
+      <div class="modal-footer">
+        <button id="deleteCancel" class="secondary-btn">Cancel</button>
+        <button id="deleteConfirm" class="danger-btn">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast glass-panel">
+    <div class="toast-content">
+      <span id="toastMessage"></span>
+    </div>
+  </div>
+
+  <div id="celebrationContainer" class="celebration-container"></div>
+
+  <script src="../utils/constants.js"></script>
+  <script src="../utils/helpers.js"></script>
+  <script src="../renderer/js/dataManager.js"></script>
+  <script src="../renderer/js/projectManager.js"></script>
+  <script src="../renderer/js/settingsManager.js"></script>
+  <script src="../renderer/js/notificationManager.js"></script>
+  <script src="../renderer/js/celebrationManager.js"></script>
+  <script src="../renderer/js/uiManager.js"></script>
+  <script src="../renderer/js/app.js"></script>
+
+</body>
+</html>
