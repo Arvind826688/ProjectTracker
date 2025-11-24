@@ -33,8 +33,11 @@ echo [INFO] Installing dependencies...
 pip install -q --upgrade pip
 if exist requirements-prod.txt (
     pip install -q -r requirements-prod.txt
-) else (
+) else if exist requirements.txt (
     pip install -q -r requirements.txt
+) else (
+    echo [WARNING] No requirements file found, installing minimal dependencies
+    pip install -q PySide6
 )
 pip install -q pyinstaller
 
@@ -50,31 +53,31 @@ echo.
 echo [INFO] Cleaning previous builds...
 if exist build rmdir /s /q build
 if exist dist rmdir /s /q dist
-if exist *.spec del /q *.spec
 
 echo [OK] Cleaned
 
-REM Build executable
+REM Build executable using spec file
 echo.
 echo [INFO] Building executable...
 echo This may take a few minutes...
 echo.
 
-pyinstaller --clean --noconfirm ^
-    --onefile ^
-    --windowed ^
-    --name="ProjectTracker" ^
-    --icon=assets/icon.ico ^
-    --add-data="focus_mode.py;." ^
-    --add-data="hud_overlay.py;." ^
-    --add-data="heatmap_calendar.py;." ^
-    --add-data="glassmorphism_effects.py;." ^
-    --add-data="profile_manager.py;." ^
-    --add-data="system_tray_manager.py;." ^
-    --hidden-import="PySide6.QtCore" ^
-    --hidden-import="PySide6.QtWidgets" ^
-    --hidden-import="PySide6.QtGui" ^
-    project_tracker_enhanced.py
+REM Check if spec file exists, if not create default build
+if exist project_tracker.spec (
+    echo [INFO] Using project_tracker.spec
+    pyinstaller --clean --noconfirm project_tracker.spec
+) else (
+    echo [INFO] No spec file found, using default build configuration
+    pyinstaller --clean --noconfirm ^
+        --onefile ^
+        --windowed ^
+        --name="ProjectTracker" ^
+        --hidden-import="PySide6.QtCore" ^
+        --hidden-import="PySide6.QtWidgets" ^
+        --hidden-import="PySide6.QtGui" ^
+        --hidden-import="PySide6.QtNetwork" ^
+        project_tracker_enhanced.py
+)
 
 if %errorlevel% neq 0 (
     echo.
@@ -83,6 +86,11 @@ if %errorlevel% neq 0 (
     echo ===========================================================
     echo.
     echo Check the error messages above for details.
+    echo.
+    echo Common fixes:
+    echo   1. Pull latest project_tracker.spec from GitHub
+    echo   2. Ensure all dependencies are installed
+    echo   3. Check if project_tracker_enhanced.py exists
     echo.
     exit /b 1
 )
@@ -108,9 +116,10 @@ if exist "dist\ProjectTracker.exe" (
     echo To run: dist\ProjectTracker.exe
     echo.
     echo [INFO] Optional next steps:
-    echo   1. Test the executable
+    echo   1. Test the executable: dist\ProjectTracker.exe
     echo   2. Create installer with Inno Setup (see BUILD_GUIDE.md)
-    echo   3. Distribute via GitHub Releases
+    echo   3. Add custom icon: Create assets/icon.ico and rebuild
+    echo   4. Distribute via GitHub Releases
     echo.
 ) else (
     echo.
@@ -119,6 +128,11 @@ if exist "dist\ProjectTracker.exe" (
     echo ===========================================================
     echo.
     echo The executable was not created. Check errors above.
+    echo.
+    echo Troubleshooting:
+    echo   1. Ensure project_tracker_enhanced.py exists
+    echo   2. Check PyInstaller version: pip install --upgrade pyinstaller
+    echo   3. Try manual build: pyinstaller project_tracker.spec
     echo.
     exit /b 1
 )
