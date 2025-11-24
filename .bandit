@@ -1,0 +1,14 @@
+# Bandit Security Configuration
+# Security scanning for Project Tracker
+
+[bandit]
+exclude_dirs = ['/tests', '/build', '/dist', '/.git']
+
+# Skip certain tests if needed
+# skips = B201,B301
+
+# Configure confidence level (LOW, MEDIUM, HIGH)
+confidence = MEDIUM
+
+# Configure severity level (LOW, MEDIUM, HIGH)
+severity = MEDIUM
