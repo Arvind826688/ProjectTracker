@@ -1,0 +1,3808 @@
+{
+  "projects": [
+    {
+      "id": "1e67be93-5533-4798-996c-16b28cf9fc83",
+      "name": "Dream Visualizer",
+      "progress": 0,
+      "description": "AI that generates visuals from user-described dreams using multimodal transformers",
+      "category": "AI/ML",
+      "tags": [
+        "AI",
+        "Vision",
+        "Dreams",
+        "Transformers"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 0,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "a19c6726-7b0a-4609-b032-0e7808d64cd0",
+      "name": "Mood-Based Music Mixer",
+      "progress": 0,
+      "description": "AI that detects mood from webcam and creates live remix playlist",
+      "category": "AI/ML",
+      "tags": [
+        "AI",
+        "Music",
+        "CV",
+        "Emotion"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 1,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "4971162d-af48-47f6-a1f8-8cdd133e54e3",
+      "name": "AI Therapist Clone",
+      "progress": 0,
+      "description": "Personalized chatbot trained on journal entries",
+      "category": "AI/ML",
+      "tags": [
+        "NLP",
+        "Personal",
+        "Chatbot"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 2,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "0c2e8c50-d465-4bbb-8263-bfec573e2883",
+      "name": "AI Wildlife Poaching Prevention",
+      "progress": 0,
+      "description": "Drone-based model to detect illegal poaching via satellite images",
+      "category": "AI/ML",
+      "tags": [
+        "CV",
+        "Drones",
+        "Conservation"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 3,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "000568fa-f693-4c0e-a771-368526b0e52d",
+      "name": "AI-powered Code Reviewer",
+      "progress": 0,
+      "description": "LLM that gives mentorship-style feedback",
+      "category": "Software",
+      "tags": [
+        "AI",
+        "Code",
+        "Mentorship"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 4,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "4a9d6028-9384-4a1d-8bce-5dccde089b5a",
+      "name": "ML Model Stress Tester",
+      "progress": 0,
+      "description": "Framework to generate edge cases for ML models",
+      "category": "AI/ML",
+      "tags": [
+        "Testing",
+        "ML",
+        "Framework"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 5,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "0eff856f-a879-45d1-b37b-60615282e31f",
+      "name": "Voice Emotion Replicator",
+      "progress": 0,
+      "description": "Mimics emotional tone in voice cloning",
+      "category": "AI/ML",
+      "tags": [
+        "Audio",
+        "Emotion",
+        "Voice"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 6,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "0e9f4bdb-bc7f-42c5-9106-bc2bbea4aa21",
+      "name": "AI Research Paper Simplifier",
+      "progress": 0,
+      "description": "Turns research papers into comics or animations",
+      "category": "AI/ML",
+      "tags": [
+        "NLP",
+        "Education",
+        "Visualization"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 7,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "a3fb6d5e-98f0-4522-9db7-615262d1f3af",
+      "name": "Movie Recommender System",
+      "progress": 0,
+      "description": "Collaborative and content-based recommendation engine",
+      "category": "AI/ML",
+      "tags": [
+        "Recommendation",
+        "ML",
+        "Web"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 8,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "8b71ab2d-ca6c-429c-8ccb-ef062fd6ca9e",
+      "name": "Fake News Detector",
+      "progress": 0,
+      "description": "NLP classification for spam and fake news",
+      "category": "AI/ML",
+      "tags": [
+        "NLP",
+        "Classification",
+        "Security"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 9,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "6958714f-4508-4af2-b430-86c923d386de",
+      "name": "Stock Price Predictor",
+      "progress": 0,
+      "description": "LSTM-based trend predictor",
+      "category": "AI/ML",
+      "tags": [
+        "Finance",
+        "LSTM",
+        "Prediction"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 10,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "56368e8e-af87-4ec4-bc8b-c0be5d2cbb66",
+      "name": "Handwritten Digit Recognition",
+      "progress": 0,
+      "description": "MNIST classifier",
+      "category": "AI/ML",
+      "tags": [
+        "CV",
+        "Classification",
+        "Beginner"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 11,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "8a729849-3490-4397-a487-7e6f9b582e12",
+      "name": "Quantum Chess",
+      "progress": 0,
+      "description": "Chess game where pieces exist in quantum superpositions",
+      "category": "Gaming",
+      "tags": [
+        "Game",
+        "Quantum",
+        "Strategy"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 12,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "1285d0fa-d76d-4d26-baa0-b821e0be53d6",
+      "name": "AI Dungeon Builder",
+      "progress": 0,
+      "description": "Game with dynamically created dungeons based on player behavior",
+      "category": "Gaming",
+      "tags": [
+        "AI",
+        "Procedural",
+        "RPG"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 13,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "f31f23de-9fe2-452e-b225-61e44a27c426",
+      "name": "Emotion-Responsive Horror Game",
+      "progress": 0,
+      "description": "Game difficulty changes based on heart rate and facial expressions",
+      "category": "Gaming",
+      "tags": [
+        "Game",
+        "Emotion",
+        "Horror"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 14,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "0f68b3f0-c75d-4bf2-b527-549646c6a847",
+      "name": "Parallel Universe Simulator",
+      "progress": 0,
+      "description": "Simulation with branching timelines",
+      "category": "Gaming",
+      "tags": [
+        "Simulation",
+        "Physics",
+        "Multiverse"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 15,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "21693c5e-5873-4b95-b8d9-25faf39aae2e",
+      "name": "Neural NPCs",
+      "progress": 0,
+      "description": "NPCs powered by local LLMs with memory",
+      "category": "Gaming",
+      "tags": [
+        "AI",
+        "NPC",
+        "LLM"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 16,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "ec4c696e-c4f0-40e1-b203-c85c12697eb6",
+      "name": "Procedural Civilization Generator",
+      "progress": 0,
+      "description": "AI builds planets, economies, and ecosystems",
+      "category": "Gaming",
+      "tags": [
+        "Procedural",
+        "AI",
+        "Simulation"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 17,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "43337881-ddd4-4acc-a961-0d4a55257998",
+      "name": "Personal Portfolio Website",
+      "progress": 0,
+      "description": "Portfolio with blog engine",
+      "category": "Web",
+      "tags": [
+        "Web",
+        "Portfolio",
+        "Blog"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 18,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "b3cbf9ab-1a59-4b50-a548-c4f7a590ea8c",
+      "name": "Event Management App",
+      "progress": 0,
+      "description": "Ticket booking web app",
+      "category": "Web",
+      "tags": [
+        "Web",
+        "Events",
+        "Booking"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 19,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "aacd631b-700b-466b-9d3d-9148e71db6c0",
+      "name": "E-commerce Site",
+      "progress": 0,
+      "description": "E-commerce with payment gateway",
+      "category": "Web",
+      "tags": [
+        "Web",
+        "E-commerce",
+        "Payment"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 20,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "9fb9fd69-8183-4d01-9ba4-b638db0ffb60",
+      "name": "Real-time Chat App",
+      "progress": 0,
+      "description": "Chat app with WebSockets",
+      "category": "Web",
+      "tags": [
+        "Web",
+        "Chat",
+        "WebSockets"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 21,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "f0e89b2f-7cec-4b7a-b8f8-a9707e83f917",
+      "name": "Web-based IDE",
+      "progress": 0,
+      "description": "Coding playground like Replit",
+      "category": "Web",
+      "tags": [
+        "Web",
+        "IDE",
+        "Cloud"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 22,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "09da41bb-10a6-4373-894e-e785cd95aea3",
+      "name": "To-do List App",
+      "progress": 0,
+      "description": "To-do list with cloud sync",
+      "category": "Mobile",
+      "tags": [
+        "Mobile",
+        "Productivity",
+        "Cloud"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 23,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "fd224db9-3293-43de-b78d-4357e80aca32",
+      "name": "Expense Tracker",
+      "progress": 0,
+      "description": "Expense tracker with OCR receipt scanning",
+      "category": "Mobile",
+      "tags": [
+        "Mobile",
+        "Finance",
+        "OCR"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 24,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "8017124c-c908-4647-8f1a-e1bd5700023f",
+      "name": "Fitness Tracker",
+      "progress": 0,
+      "description": "Using mobile sensors (accelerometer, GPS)",
+      "category": "Mobile",
+      "tags": [
+        "Mobile",
+        "Health",
+        "Sensors"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 25,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "3e9bc204-d538-4854-9adc-0dd10c987e76",
+      "name": "Offline Note-taking App",
+      "progress": 0,
+      "description": "Note-taking app with encryption",
+      "category": "Mobile",
+      "tags": [
+        "Mobile",
+        "Notes",
+        "Security"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 26,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "3649b1eb-55bb-4829-a7cb-242b5ef01b7d",
+      "name": "AR Educational App",
+      "progress": 0,
+      "description": "AR anatomy or astronomy viewer",
+      "category": "Mobile",
+      "tags": [
+        "Mobile",
+        "AR",
+        "Education"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 27,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "f633d9c6-b08e-48ec-bf6f-11d18c8c9cdd",
+      "name": "ESP32 AI Camera Trap",
+      "progress": 0,
+      "description": "ESP32-CAM with TensorFlow Lite to detect birds/insects",
+      "category": "Hardware",
+      "tags": [
+        "ESP32",
+        "AI",
+        "Camera",
+        "IoT"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 28,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "47cb6276-d36d-4c92-9ed0-16bd915454eb",
+      "name": "Arduino TinyML Gesture Controller",
+      "progress": 0,
+      "description": "Hand gesture recognition with ML",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "TinyML",
+        "Gestures"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 29,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "121f164c-5dcf-48c1-9a7a-b33a6ed7232f",
+      "name": "RPi GPU-Lite ML Node",
+      "progress": 0,
+      "description": "AI node with Coral TPU accelerator",
+      "category": "Hardware",
+      "tags": [
+        "RPi",
+        "AI",
+        "TPU"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 30,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "7c5f8dd5-b2e5-43f5-9691-f001f3201626",
+      "name": "3D-Printed Prosthetic Hand",
+      "progress": 0,
+      "description": "Low-cost prosthetic with AI control",
+      "category": "Hardware",
+      "tags": [
+        "3D-Print",
+        "AI",
+        "Healthcare"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 31,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "a7cc1f82-5ef6-4580-b926-415528e1795e",
+      "name": "Mini Wind Tunnel",
+      "progress": 0,
+      "description": "3D-printed wind tunnel with Arduino sensors",
+      "category": "Hardware",
+      "tags": [
+        "3D-Print",
+        "Arduino",
+        "Physics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 32,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "5739d88b-15be-4925-b721-2714f2ca4b39",
+      "name": "DIY CanSat Prototype",
+      "progress": 0,
+      "description": "Pico-satellite with ESP32 and sensors",
+      "category": "Hardware",
+      "tags": [
+        "ESP32",
+        "Aerospace",
+        "Sensors"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 33,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "f84865d7-74c9-45ed-94ac-0acd977c4599",
+      "name": "Rocket Flight Computer",
+      "progress": 0,
+      "description": "Arduino/ESP32 with IMU and pressure sensors",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "Aerospace",
+        "Rocket"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 34,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "a7532e76-642c-4065-a267-b929fa7d1ab7",
+      "name": "Pendulum Chaos Analyzer",
+      "progress": 0,
+      "description": "Double pendulum with ML prediction",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "Physics",
+        "ML"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 35,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "162baf5e-905c-40ec-8545-9e623792e3c6",
+      "name": "pH Water Quality Station",
+      "progress": 0,
+      "description": "Arduino pH probe with ML classification",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "Chemistry",
+        "Sensors"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 36,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "5894473b-308b-457d-95fe-c1d66d147046",
+      "name": "DIY Colorimeter",
+      "progress": 0,
+      "description": "3D-printed with Arduino RGB sensor",
+      "category": "Hardware",
+      "tags": [
+        "3D-Print",
+        "Arduino",
+        "Chemistry"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 37,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "37be9666-bfdc-4d1c-a787-eaccc29a555f",
+      "name": "Gas Sensor Array",
+      "progress": 0,
+      "description": "Electronic nose with ML classification",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "Sensors",
+        "ML"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 38,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "ce07cb95-3968-4594-89fe-9d5c02be0eb2",
+      "name": "Plant Health Monitor",
+      "progress": 0,
+      "description": "ESP32 with soil sensors and TinyML",
+      "category": "Hardware",
+      "tags": [
+        "ESP32",
+        "IoT",
+        "Agriculture"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 39,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "f43ffc03-dc1a-4c68-a80f-ec2bebadaac3",
+      "name": "DIY Microscope with AI",
+      "progress": 0,
+      "description": "3D-printed microscope with CNN cell counter",
+      "category": "Hardware",
+      "tags": [
+        "3D-Print",
+        "RPi",
+        "Biology"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 40,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "95a75ee0-33f9-4500-93b2-ad194c030af1",
+      "name": "Wearable Biometric Patch",
+      "progress": 0,
+      "description": "Arduino with pulse and temp sensors",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "Health",
+        "Wearable"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 41,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "d9f0cae1-2279-415f-8962-565bebf92ca8",
+      "name": "Smart Beehive Monitor",
+      "progress": 0,
+      "description": "ESP32 with sound and temp sensors",
+      "category": "Hardware",
+      "tags": [
+        "ESP32",
+        "IoT",
+        "Agriculture"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 42,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "ba3dba71-2f44-4354-8941-051f1cc60713",
+      "name": "Air Quality Microstation",
+      "progress": 0,
+      "description": "Arduino with PM2.5 and CO2 sensors",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "Environment",
+        "Sensors"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 43,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "f6efc427-8ebc-48e2-b9ad-ccb60172d77a",
+      "name": "Autonomous Drone Platform",
+      "progress": 0,
+      "description": "Pixhawk with RPi and LiDAR",
+      "category": "Hardware",
+      "tags": [
+        "Drone",
+        "RPi",
+        "Aerospace"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 44,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "042842f6-b3fe-477d-a196-a84debd3d424",
+      "name": "Rocket Engine Test Stand",
+      "progress": 0,
+      "description": "Load cells and thermocouples with Arduino",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "Aerospace",
+        "Testing"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 45,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "66c95f69-5a16-4fec-80d9-00819ecb4dad",
+      "name": "Gyroscope Platform",
+      "progress": 0,
+      "description": "3D-printed with IMU for spacecraft simulation",
+      "category": "Hardware",
+      "tags": [
+        "3D-Print",
+        "Arduino",
+        "Aerospace"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 46,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "4cfc908b-580e-4420-b21c-f0a511ada08a",
+      "name": "DIY LIDAR Scanner",
+      "progress": 0,
+      "description": "Ultrasonic sensors in rotating mount",
+      "category": "Hardware",
+      "tags": [
+        "Arduino",
+        "RPi",
+        "Sensors"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 47,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "dfeea838-22d8-45e8-8386-5c018b04deeb",
+      "name": "Atmospheric Probe",
+      "progress": 0,
+      "description": "Balloon with ESP32 logging sensors",
+      "category": "Hardware",
+      "tags": [
+        "ESP32",
+        "Aerospace",
+        "Weather"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 48,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "c4bc7cc9-9d33-43b6-9e45-4e511e996e8e",
+      "name": "Reaction Wheel Satellite Simulator",
+      "progress": 0,
+      "description": "3D-printed platform with Arduino",
+      "category": "Hardware",
+      "tags": [
+        "3D-Print",
+        "Arduino",
+        "Aerospace"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 49,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "7c2baae9-acd6-4c1e-bf14-a087ebcdf8e0",
+      "name": "CubeSat On-board Autonomous Manager",
+      "progress": 0,
+      "description": "Autonomous payload manager with ML for CubeSats",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "ML",
+        "Satellite"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 50,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "1741ebeb-3c03-4da1-a2f1-c33687ae37ac",
+      "name": "Launch Vehicle Digital Twin",
+      "progress": 0,
+      "description": "High-fidelity simulator for small launch vehicles",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "Simulation",
+        "ML"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 51,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "d9ceb961-e064-467a-9d2e-9da89f348a46",
+      "name": "Predictive Aircraft Maintenance",
+      "progress": 0,
+      "description": "Federated learning for aircraft component failure prediction",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "ML",
+        "Maintenance"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 52,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "181ed93c-7fa6-4917-85f8-896402835997",
+      "name": "Visual-Inertial SLAM for UAVs",
+      "progress": 0,
+      "description": "Lightweight SLAM for GPS-denied environments",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "SLAM",
+        "Computer Vision"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 53,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "52de90be-d490-4369-8a09-5359c7565e9c",
+      "name": "Sonic-boom Footprint Modeler",
+      "progress": 0,
+      "description": "ML-accelerated sonic boom simulation toolkit",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "ML",
+        "Acoustics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 54,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "d09cf508-58bb-4135-b9c6-478e9a32c57d",
+      "name": "Star Map Visualizer",
+      "progress": 0,
+      "description": "Exoplanet and star map visualization",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "Visualization",
+        "Astronomy"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 55,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "1ce6020f-a84a-4ce5-bc9d-7368f0ff7a3f",
+      "name": "Asteroid Detection AI",
+      "progress": 0,
+      "description": "AI system for telescope data analysis",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "AI",
+        "Astronomy"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 56,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "8f15a3cf-1598-4b6d-847a-8b919da16a8b",
+      "name": "Orbital Mechanics Simulator",
+      "progress": 0,
+      "description": "Physics-based orbital simulation",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "Physics",
+        "Simulation"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 57,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "9d6436a7-bf5a-4dfc-b614-d74a8a6d0186",
+      "name": "Satellite Cloud Detection",
+      "progress": 0,
+      "description": "ML model for satellite imagery",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "ML",
+        "Computer Vision"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 58,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "00218993-76fc-4c5d-ad9c-13528213b525",
+      "name": "Mars Terrain 3D Map",
+      "progress": 0,
+      "description": "3D map builder using NASA HiRISE data",
+      "category": "Aerospace",
+      "tags": [
+        "Aerospace",
+        "3D",
+        "Mars"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 59,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "1fd81c4d-8c2e-47e6-afe5-a912a3c2b6ed",
+      "name": "GPU Fluid Simulation",
+      "progress": 0,
+      "description": "Real-time 2D/3D fluid dynamics with CUDA",
+      "category": "GPU/HPC",
+      "tags": [
+        "GPU",
+        "CUDA",
+        "Physics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 60,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "a4024283-4c10-450a-a01b-904c76e30bc5",
+      "name": "Neural Style Transfer",
+      "progress": 0,
+      "description": "Massive-scale style transfer on 4K/8K images",
+      "category": "GPU/HPC",
+      "tags": [
+        "GPU",
+        "AI",
+        "Art"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 61,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "e49dabf3-55ed-47b7-be44-c586964f21e2",
+      "name": "GPU Ray Tracing Renderer",
+      "progress": 0,
+      "description": "Path tracer with CUDA acceleration",
+      "category": "GPU/HPC",
+      "tags": [
+        "GPU",
+        "CUDA",
+        "Graphics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 62,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "c7002f0f-8c22-4d0b-bbf1-bf3f82212c6b",
+      "name": "Bio-Inspired Evolution Simulator",
+      "progress": 0,
+      "description": "GPU-parallel agent simulation",
+      "category": "GPU/HPC",
+      "tags": [
+        "GPU",
+        "AI",
+        "Simulation"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 63,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "1686cd38-3477-40fc-bb05-e58ce8e22b03",
+      "name": "Massive Graph Analytics",
+      "progress": 0,
+      "description": "GPU-accelerated PageRank and community detection",
+      "category": "GPU/HPC",
+      "tags": [
+        "GPU",
+        "Graphs",
+        "Analytics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 64,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "225fe915-db65-41af-9a8a-1ba44c44cf9e",
+      "name": "Deep Fake Video Generator",
+      "progress": 0,
+      "description": "Real-time deepfake pipeline",
+      "category": "GPU/HPC",
+      "tags": [
+        "GPU",
+        "AI",
+        "Video"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 65,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "7ba6f203-a052-4523-9a97-75a799618606",
+      "name": "Census Data Visualization Dashboard",
+      "progress": 0,
+      "description": "Interactive dashboard for demographic data",
+      "category": "Data Science",
+      "tags": [
+        "Data",
+        "Visualization",
+        "Dashboard"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 66,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "6f92a8ec-323a-44f1-87c1-ecb487b62a4b",
+      "name": "Predictive Maintenance for IoT",
+      "progress": 0,
+      "description": "ML for industrial equipment failure prediction",
+      "category": "Data Science",
+      "tags": [
+        "ML",
+        "IoT",
+        "Maintenance"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 67,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "a7ddfa03-ae61-4327-9d05-5dc9eb2d4077",
+      "name": "Social Media Sentiment Analysis",
+      "progress": 0,
+      "description": "Twitter/Reddit sentiment analyzer",
+      "category": "Data Science",
+      "tags": [
+        "NLP",
+        "Social Media",
+        "Analytics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 68,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "d87d6b33-3799-4531-8ddc-404ed2c23ca6",
+      "name": "Traffic Congestion Predictor",
+      "progress": 0,
+      "description": "Live map data analysis and prediction",
+      "category": "Data Science",
+      "tags": [
+        "ML",
+        "Maps",
+        "Transport"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 69,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "42a04028-fbeb-43e8-a6bd-41a9aa6925e0",
+      "name": "Weather Pattern Analyzer",
+      "progress": 0,
+      "description": "Historical weather data analysis",
+      "category": "Data Science",
+      "tags": [
+        "Data",
+        "Weather",
+        "Analytics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 70,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "48d16030-a1ff-428f-8cb6-5903d24889f1",
+      "name": "Fake Review Detector",
+      "progress": 0,
+      "description": "NLP and ML for review classification",
+      "category": "Data Science",
+      "tags": [
+        "NLP",
+        "ML",
+        "Security"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 71,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "550b845c-e448-4106-9fc0-258003f1b0ab",
+      "name": "Climate Disaster Predictor",
+      "progress": 0,
+      "description": "ML prediction for environmental crises",
+      "category": "Data Science",
+      "tags": [
+        "ML",
+        "Climate",
+        "Prediction"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 72,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "65bccf30-0926-46a3-9a82-9d817bd61d8a",
+      "name": "Password Strength Analyzer",
+      "progress": 0,
+      "description": "Password complexity checker",
+      "category": "Security",
+      "tags": [
+        "Security",
+        "Tools",
+        "Passwords"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 73,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "168e1c6e-efa6-4633-9d73-392c99fda602",
+      "name": "File Encryption Tool",
+      "progress": 0,
+      "description": "AES/RSA encryption implementation",
+      "category": "Security",
+      "tags": [
+        "Security",
+        "Encryption",
+        "Tools"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 74,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "fee8c741-f46d-481b-88b0-59b700d453b2",
+      "name": "Keylogger Detector",
+      "progress": 0,
+      "description": "System monitoring for malicious keystroke loggers",
+      "category": "Security",
+      "tags": [
+        "Security",
+        "Detection",
+        "System"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 75,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "b4bbb7d0-0933-41f2-aab0-a5a19d39ed53",
+      "name": "Intrusion Detection System",
+      "progress": 0,
+      "description": "ML-based network intrusion detection",
+      "category": "Security",
+      "tags": [
+        "Security",
+        "ML",
+        "Network"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 76,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "b01a642a-6d9a-483f-be6d-51a1f5581051",
+      "name": "Blockchain File Sharing",
+      "progress": 0,
+      "description": "Secure file sharing with blockchain",
+      "category": "Security",
+      "tags": [
+        "Blockchain",
+        "Security",
+        "P2P"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 77,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "0040b16a-ff79-462e-aef8-5dffb5711132",
+      "name": "Deepfake Detection Service",
+      "progress": 0,
+      "description": "Multimodal AI for synthetic media detection",
+      "category": "Security",
+      "tags": [
+        "AI",
+        "Security",
+        "Detection"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 78,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "21644778-f373-4351-9896-ae1b89b42d6f",
+      "name": "Quantum-Resistant Encryption",
+      "progress": 0,
+      "description": "Post-quantum cryptography implementation",
+      "category": "Security",
+      "tags": [
+        "Security",
+        "Quantum",
+        "Crypto"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 79,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "e3782ad4-1ff8-40d2-8ff4-e191a1aef855",
+      "name": "IoT Weather Station",
+      "progress": 0,
+      "description": "Multi-sensor weather monitoring",
+      "category": "Robotics",
+      "tags": [
+        "IoT",
+        "Sensors",
+        "Weather"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 80,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "588284bf-a1da-4a36-bde8-8ba149bff1be",
+      "name": "Smart Irrigation System",
+      "progress": 0,
+      "description": "Automated plant watering with sensors",
+      "category": "Robotics",
+      "tags": [
+        "IoT",
+        "Agriculture",
+        "Automation"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 81,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "fd9fa46f-733d-417f-8c92-374e55326776",
+      "name": "Home Automation with AI",
+      "progress": 0,
+      "description": "Voice-controlled smart home",
+      "category": "Robotics",
+      "tags": [
+        "IoT",
+        "AI",
+        "Voice"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 82,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "e3a69110-10e6-44dd-bf8f-0aedf4281d30",
+      "name": "Object-Following Robot",
+      "progress": 0,
+      "description": "Autonomous tracking robot",
+      "category": "Robotics",
+      "tags": [
+        "Robot",
+        "CV",
+        "Autonomous"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 83,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "00a30935-9d0c-4a05-bdb2-4c5f67cf2c93",
+      "name": "Swarm Robotics Simulation",
+      "progress": 0,
+      "description": "Multi-agent coordination simulator",
+      "category": "Robotics",
+      "tags": [
+        "Robot",
+        "Swarm",
+        "Simulation"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 84,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "80dcb431-1a49-4f7b-b5ea-1ca4f1c6c6a0",
+      "name": "Edge-AI Robot Vision",
+      "progress": 0,
+      "description": "Real-time vision for robots",
+      "category": "Robotics",
+      "tags": [
+        "Robot",
+        "AI",
+        "Vision"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 85,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "8f40424c-6295-461d-9715-e63544254475",
+      "name": "Simple Linux Shell",
+      "progress": 0,
+      "description": "Basic command-line shell implementation",
+      "category": "Systems",
+      "tags": [
+        "OS",
+        "C",
+        "Shell"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 86,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "b8b08b6e-2fc8-44d0-862c-96cb050c4ea7",
+      "name": "Custom File System",
+      "progress": 0,
+      "description": "File system implementation in C",
+      "category": "Systems",
+      "tags": [
+        "OS",
+        "C",
+        "FileSystem"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 87,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "3e6f9c1b-2573-4aad-939b-1a5c5ff737c9",
+      "name": "Memory Allocator Simulator",
+      "progress": 0,
+      "description": "Custom memory management",
+      "category": "Systems",
+      "tags": [
+        "OS",
+        "C",
+        "Memory"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 88,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "aa47f3a4-a391-44b2-a7b3-9a959aabd118",
+      "name": "Process Scheduler Visualizer",
+      "progress": 0,
+      "description": "Visual tool for scheduling algorithms",
+      "category": "Systems",
+      "tags": [
+        "OS",
+        "Visualization",
+        "Scheduling"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 89,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "1d31b2c9-9c38-483a-9d3d-64e89fa008ef",
+      "name": "Microkernel OS",
+      "progress": 0,
+      "description": "Educational microkernel implementation",
+      "category": "Systems",
+      "tags": [
+        "OS",
+        "C",
+        "Kernel"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 90,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "1df534db-9cf7-4263-92e7-bd9c53c52814",
+      "name": "Library Management System",
+      "progress": 0,
+      "description": "Basic CRUD application",
+      "category": "Database",
+      "tags": [
+        "Database",
+        "Web",
+        "CRUD"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 91,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "4ad7428b-9705-4e31-8f14-d3b3658451f4",
+      "name": "Real-time Analytics Dashboard",
+      "progress": 0,
+      "description": "MongoDB-based analytics",
+      "category": "Database",
+      "tags": [
+        "Database",
+        "Analytics",
+        "NoSQL"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 92,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "8aa56233-aa8e-4722-aa9f-4ce2a1550b36",
+      "name": "Distributed NoSQL Prototype",
+      "progress": 0,
+      "description": "Mini distributed database",
+      "category": "Database",
+      "tags": [
+        "Database",
+        "Distributed",
+        "NoSQL"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 93,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "b422ccba-61fa-4c61-868b-b4cc83d737bb",
+      "name": "Data Migration Tool",
+      "progress": 0,
+      "description": "Database versioning and migration",
+      "category": "Database",
+      "tags": [
+        "Database",
+        "Tools",
+        "Migration"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 94,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "5eaa7994-f4a8-4eba-98cc-96e5a17cde86",
+      "name": "Time-series Database",
+      "progress": 0,
+      "description": "Database for satellite telemetry",
+      "category": "Database",
+      "tags": [
+        "Database",
+        "Time-series",
+        "Aerospace"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 95,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "4f0524cf-9d83-43c3-ae96-0c29088417f8",
+      "name": "Epidemic Spread Simulator",
+      "progress": 0,
+      "description": "Disease propagation modeling",
+      "category": "Science",
+      "tags": [
+        "Simulation",
+        "Biology",
+        "Math"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 96,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "b5cdad7a-ba90-4692-b21f-f12a7177a9d1",
+      "name": "Rocket Trajectory Simulator",
+      "progress": 0,
+      "description": "Physics-based trajectory calculation",
+      "category": "Science",
+      "tags": [
+        "Physics",
+        "Aerospace",
+        "Simulation"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 97,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "1c1a7e59-6866-4923-ae46-e5d78b3a3c3e",
+      "name": "Molecular Dynamics Simulator",
+      "progress": 0,
+      "description": "Parallel computing for molecular simulation",
+      "category": "Science",
+      "tags": [
+        "Physics",
+        "HPC",
+        "Chemistry"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 98,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "d165eb09-1e71-4aa4-b341-29da8c4c842a",
+      "name": "Weather Prediction Model",
+      "progress": 0,
+      "description": "Historical weather modeling",
+      "category": "Science",
+      "tags": [
+        "ML",
+        "Weather",
+        "Prediction"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 99,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "4c6bd5be-27e4-48ca-84a5-9a06887bac72",
+      "name": "Cellular Automata Simulator",
+      "progress": 0,
+      "description": "Ecosystem simulation with CA",
+      "category": "Science",
+      "tags": [
+        "Simulation",
+        "Biology",
+        "Math"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 100,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "e1ad81f4-01e9-458e-98cc-abf7272d615e",
+      "name": "Expense Manager",
+      "progress": 0,
+      "description": "Personal finance tracking app",
+      "category": "Finance",
+      "tags": [
+        "Finance",
+        "Mobile",
+        "Personal"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 101,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "a44a08da-7843-42cf-ac8d-6a71db50ba70",
+      "name": "Stock Analysis Dashboard",
+      "progress": 0,
+      "description": "Real-time stock data visualization",
+      "category": "Finance",
+      "tags": [
+        "Finance",
+        "Data",
+        "Dashboard"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 102,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "fb87cc0f-8b86-406d-9568-581d41d54c39",
+      "name": "Credit Risk Prediction",
+      "progress": 0,
+      "description": "ML for loan default prediction",
+      "category": "Finance",
+      "tags": [
+        "Finance",
+        "ML",
+        "Risk"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 103,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "5e6bbc86-b244-455c-856b-334c334fabd4",
+      "name": "Blockchain Transaction Ledger",
+      "progress": 0,
+      "description": "Distributed ledger implementation",
+      "category": "Finance",
+      "tags": [
+        "Blockchain",
+        "Finance",
+        "Crypto"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 104,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "4618c967-4adb-42b0-95d3-48cb34d394df",
+      "name": "Algorithmic Trading Bot",
+      "progress": 0,
+      "description": "Backtested trading strategies",
+      "category": "Finance",
+      "tags": [
+        "Finance",
+        "ML",
+        "Trading"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 105,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "06663598-4e03-45ee-8988-25ea392d2e54",
+      "name": "Fraud Detection System",
+      "progress": 0,
+      "description": "ML anomaly detection for transactions",
+      "category": "Finance",
+      "tags": [
+        "Finance",
+        "ML",
+        "Security"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 106,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "ebb8c736-1f35-4e03-9fe7-16af2d3679df",
+      "name": "Quiz Web App",
+      "progress": 0,
+      "description": "Interactive learning platform",
+      "category": "Education",
+      "tags": [
+        "Web",
+        "Education",
+        "Quiz"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 107,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Beginner"
+      ]
+    },
+    {
+      "id": "cb98cbeb-543b-4f5b-bf00-a62a80ca3fa4",
+      "name": "E-learning Platform",
+      "progress": 0,
+      "description": "Course management with progress tracking",
+      "category": "Education",
+      "tags": [
+        "Web",
+        "Education",
+        "LMS"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 108,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "d2e86cd0-0558-43af-913a-7a8c68354c5e",
+      "name": "AI Exam Evaluator",
+      "progress": 0,
+      "description": "Automated grading system",
+      "category": "Education",
+      "tags": [
+        "AI",
+        "Education",
+        "NLP"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 109,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "bea5bed0-3ee1-4010-9a71-08562f0fd6ee",
+      "name": "AR Science Experiments",
+      "progress": 0,
+      "description": "Augmented reality learning app",
+      "category": "Education",
+      "tags": [
+        "AR",
+        "Education",
+        "Science"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 110,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "f4dbbb86-2e53-436c-a269-0b624a63a76a",
+      "name": "AI Tutor Chatbot",
+      "progress": 0,
+      "description": "Coding tutor with adaptive learning",
+      "category": "Education",
+      "tags": [
+        "AI",
+        "Education",
+        "Chatbot"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 111,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "926765c0-058e-4ecb-9931-4133b7def02d",
+      "name": "Carbon Credit NFT Exchange",
+      "progress": 0,
+      "description": "Verified carbon credits as NFTs",
+      "category": "Blockchain",
+      "tags": [
+        "Blockchain",
+        "NFT",
+        "Climate"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 112,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "7fbd6902-6d6c-479f-a175-422ed3b8a0ae",
+      "name": "Decentralized Scholarship Fund",
+      "progress": 0,
+      "description": "Smart contracts for grants",
+      "category": "Blockchain",
+      "tags": [
+        "Blockchain",
+        "Education",
+        "Smart Contracts"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 113,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "9007ec6b-d4ab-4465-b136-ef0e922ca1ac",
+      "name": "AI Blockchain Voting System",
+      "progress": 0,
+      "description": "Transparent voting with anomaly detection",
+      "category": "Blockchain",
+      "tags": [
+        "Blockchain",
+        "AI",
+        "Voting"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 114,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "79e9c3c5-f4f4-4705-9b45-f06fa9f9ba03",
+      "name": "Decentralized Cloud Marketplace",
+      "progress": 0,
+      "description": "Compute sharing platform",
+      "category": "Blockchain",
+      "tags": [
+        "Blockchain",
+        "Cloud",
+        "P2P"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 115,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "e52fee2d-ea86-4a8e-a378-4503138eedf5",
+      "name": "Virtual Memory Palace",
+      "progress": 0,
+      "description": "3D knowledge storage and recall system",
+      "category": "AR/VR",
+      "tags": [
+        "VR",
+        "Memory",
+        "3D"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 116,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "7bb78d1d-004b-421d-baac-1ea0d317fdc4",
+      "name": "AR Time Machine",
+      "progress": 0,
+      "description": "Historical street view in AR",
+      "category": "AR/VR",
+      "tags": [
+        "AR",
+        "History",
+        "Mobile"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 117,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "2fe4fc6f-6ba3-4d28-ac4a-708e034124fb",
+      "name": "VR Emotion Theater",
+      "progress": 0,
+      "description": "Environment shaped by emotions",
+      "category": "AR/VR",
+      "tags": [
+        "VR",
+        "Emotion",
+        "Interactive"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 118,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "eaa0b698-1912-4ac7-9887-9b3581547eae",
+      "name": "AI Museum Curator",
+      "progress": 0,
+      "description": "Generated VR museums",
+      "category": "AR/VR",
+      "tags": [
+        "VR",
+        "AI",
+        "Museum"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 119,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "32fea546-0b24-40bd-9450-4f93baaa963c",
+      "name": "Dream-to-VR Converter",
+      "progress": 0,
+      "description": "Explorable VR from dream descriptions",
+      "category": "AR/VR",
+      "tags": [
+        "VR",
+        "AI",
+        "Dreams"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 120,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "8e323068-216f-41fd-a700-11e5aa8d27cf",
+      "name": "Code Poetry Generator",
+      "progress": 0,
+      "description": "Valid code that's also poetry",
+      "category": "Creative",
+      "tags": [
+        "Art",
+        "Code",
+        "Poetry"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 121,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "e841e45f-1819-4043-ab24-752dd80f9618",
+      "name": "Generative Architecture Designer",
+      "progress": 0,
+      "description": "AI-designed buildings",
+      "category": "Creative",
+      "tags": [
+        "AI",
+        "Architecture",
+        "3D"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 122,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "55dd6890-bb02-4ba4-9f37-75eee10dfa12",
+      "name": "Synesthetic Art Tool",
+      "progress": 0,
+      "description": "Music to colors/shapes converter",
+      "category": "Creative",
+      "tags": [
+        "Art",
+        "Music",
+        "Visual"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 123,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "b6c45366-8081-4d71-b4a3-6983e2b9bb21",
+      "name": "AI Filmmaker",
+      "progress": 0,
+      "description": "Automated movie generation from prompts",
+      "category": "Creative",
+      "tags": [
+        "AI",
+        "Video",
+        "Film"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 124,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "0bee649f-15bb-4471-8104-14278d82300c",
+      "name": "Generative Comic Creator",
+      "progress": 0,
+      "description": "Text to comic panels with art",
+      "category": "Creative",
+      "tags": [
+        "AI",
+        "Art",
+        "Comics"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 125,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "fa4f0ebf-5192-411a-a733-269680b8b0ef",
+      "name": "Serverless Photo Storage API",
+      "progress": 0,
+      "description": "AWS Lambda + S3 implementation",
+      "category": "Cloud",
+      "tags": [
+        "Cloud",
+        "AWS",
+        "Serverless"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 126,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "1e0d2051-007c-4bb6-84a9-d7c94e4c75d8",
+      "name": "CI/CD Pipeline",
+      "progress": 0,
+      "description": "GitHub Actions + Docker automation",
+      "category": "Cloud",
+      "tags": [
+        "DevOps",
+        "CI/CD",
+        "Docker"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 127,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Intermediate"
+      ]
+    },
+    {
+      "id": "35097a6f-210d-4122-adec-5583fee23f89",
+      "name": "Distributed File Storage",
+      "progress": 0,
+      "description": "Mini HDFS implementation",
+      "category": "Cloud",
+      "tags": [
+        "Cloud",
+        "Distributed",
+        "Storage"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 128,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    },
+    {
+      "id": "36813862-1379-47ca-9911-d72ebe85a679",
+      "name": "Kubernetes Auto-scaler",
+      "progress": 0,
+      "description": "AI-driven resource scaling",
+      "category": "Cloud",
+      "tags": [
+        "Cloud",
+        "K8s",
+        "AI"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 129,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Research"
+      ]
+    },
+    {
+      "id": "eb8701cb-b3f9-4d3c-a42a-682d90e33d41",
+      "name": "Multi-cloud Cost Optimizer",
+      "progress": 0,
+      "description": "Cloud cost analysis dashboard",
+      "category": "Cloud",
+      "tags": [
+        "Cloud",
+        "Analytics",
+        "FinOps"
+      ],
+      "created_at": "2025-11-23T17:14:02.894557",
+      "completed_at": null,
+      "updated_at": "2025-11-23T17:14:02.894557",
+      "deadline": null,
+      "paused": false,
+      "order_index": 130,
+      "progress_history": [],
+      "sub_tasks": [],
+      "time_entries": [],
+      "recurring_pattern": null,
+      "recurring_interval": 1,
+      "is_template": false,
+      "archived": false,
+      "dependencies": [],
+      "notes": [
+        "Difficulty: Advanced"
+      ]
+    }
+  ],
+  "last_saved": "2025-11-23T17:14:02.894557",
+  "version": "2.0"
+}
