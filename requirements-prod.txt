@@ -9,7 +9,7 @@ cryptography>=41.0.7  # Encrypted data storage
 pycryptodome>=3.19.0  # Additional encryption utilities
 
 # Performance
-psutil>=5.9.6  # System monitoring and resource management
+psutil>=7.2.2  # System monitoring and resource management
 
 # Data Processing
 numpy>=1.26.0  # Analytics and statistics
