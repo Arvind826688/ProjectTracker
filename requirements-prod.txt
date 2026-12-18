@@ -6,7 +6,7 @@ PySide6>=6.6.0
 
 # Security
 cryptography>=41.0.7  # Encrypted data storage
-pycryptodome>=3.19.0  # Additional encryption utilities
+pycryptodome>=4.8.0  # Additional encryption utilities
 
 # Performance
 psutil>=5.9.6  # System monitoring and resource management
